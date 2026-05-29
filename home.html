@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><!DOCTYPE html><!DOCTYPE html><!DOCTYPE html><!DOCTYPE html><!DOCTYPE html><<!DOCTYPE html>!DOCTYPE html><!DOCTYPE html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEBINET | لبيع الأجهزة الإلكترونية</title>
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --main-purple: #4b0082; /* اللون النهدي الغامق */
+            --light-purple: #f3e5f5;
+            --white: #ffffff;
+            --gray-bg: #f9f9f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--gray-bg);
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* --- الجزء العلوي (نهدي بالكامل) --- */
+        header {
+            background-color: var(--main-purple);
+            color: var(--white);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-symbol {
+            background: var(--white);
+            color: var(--main-purple);
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50% 0 50% 50%;
+            font-size: 28px;
+            font-weight: 900;
+            border: 2px solid var(--white);
+        }
+
+        .company-name {
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .cart-icon {
+            position: relative;
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: #e91e63;
+            color: white;
+            font-size: 12px;
+            padding: 2px 7px;
+            border-radius: 50%;
+        }
+
+        /* --- قسم من نحن (تحت الجزء العلوي) --- */
+        .about-section {
+            padding: 60px 10%;
+            background: var(--white);
+            margin-bottom: 20px;
+            border-bottom: 4px solid var(--main-purple);
+        }
+
+        .about-section h2 {
+            color: var(--main-purple);
+            font-size: 36px;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+        }
+
+        .about-section h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--main-purple);
+            margin: 10px auto;
+        }
+
+        .about-text {
+            font-size: 19px;
+            text-align: justify;
+            color: #444;
+            background: var(--light-purple);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        /* --- قسم المنتجات --- */
+        .products-container {
+            padding: 40px 5%;
+        }
+
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: 0.4s;
+            border: 1px solid #eee;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(75, 0, 130, 0.15);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            font-size: 18px;
+            color: var(--main-purple);
+            margin-bottom: 10px;
+        }
+
+        .price-tag {
+            font-weight: bold;
+            font-size: 22px;
+            color: #333;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .btn-buy {
+            background: var(--main-purple);
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-buy:hover { opacity: 0.9; }
+
+        /* --- تواصل معنا --- */
+        .contact-footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 50px 5%;
+            margin-top: 50px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .footer-logo .logo-symbol { margin: 0 auto 15px; }
+
+        .contact-info p { margin: 10px 0; font-size: 18px; }
+
+        .social-links { margin-top: 20px; }
+
+        .social-links a {
+            color: white;
+            font-size: 28px;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover { color: var(--light-purple); }
+
+        @media (max-width: 768px) {
+            .company-name { font-size: 24px; }
+            .about-section { padding: 40px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-section">
+        <div class="logo-symbol">W</div>
+        <div class="company-name">WEBINET</div>
+    </div>
+    <nav style="display: flex; gap: 20px;">
+        <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-badge">0</span>
+        </div>
+    </nav>
+</header>
+
+<section class="about-section">
+    <h2>من نحن</h2>
+    <div class="about-text">
+        تعد شركة <strong>WEBINET</strong> واحدة من المؤسسات الرائدة والموثوقة في قلب العاصمة الأردنية عمان، حيث تخصصنا منذ انطلاقتنا في تقديم أحدث ما توصلت إليه التكنولوجيا العالمية في عالم الأجهزة الإلكترونية. نحن في WEBINET نؤمن بأن التكنولوجيا هي عصب الحياة العصرية، ولذلك نعمل جاهدين لتوفير تشكيلة واسعة ومتنوعة تشمل أحدث الهواتف الذكية، أجهزة الحاسوب المحمولة، ملحقات الألعاب المحترفة، وأنظمة الصوت الذكية. ما يميزنا في السوق المحلي هو التزامنا المطلق بتقديم منتجات أصلية 100% مع كفالات حقيقية تضمن راحة بال العميل، حيث نسعى دائماً لبناء علاقة ثقة طويلة الأمد مع زبائننا الكرام. يضم فريقنا نخبة من الخبراء التقنيين الذين يحرصون على تقديم المشورة والمساعدة لكل عميل لضمان اختيار الجهاز الذي يناسب احتياجاته وميزانيته بدقة. نحن لا نبيع مجرد أجهزة، بل نقدم تجربة متكاملة تبدأ من لحظة دخولك لمتجرنا وحتى خدمات ما بعد البيع المتميزة. فروعنا في عمان مجهزة بأحدث الإصدارات فور صدورها عالمياً، لنبقى دائماً الخيار الأول لعشاق التميز الرقمي. إن رؤية WEBINET تتمثل في نشر الوعي التقني وتسهيل الحصول على الأدوات الذكية التي تسهم في تطوير الأعمال والتعليم والترفيه في المملكة الأردنية الهاشمية. نحن نفتخر بكوننا جزءاً من نمو المجتمع الرقمي الأردني، ونعدكم دائماً بمواكبة كل جديد وبأسعار تنافسية تناسب الجميع. ثقتكم هي سر نجاحنا، وابتكارنا هو طريقنا نحو المستقبل. أهلاً بكم في عالم WEBINET، حيث تجتمع الجودة مع الابتكار في مكان واحد لخدمتكم بأفضل صورة ممكنة. نحن هنا لنكون شريككم التقني الدائم في كل خطوة نحو التطور والنجاح.
+    </div>
+</section>
+
+<section class="products-container">
+    <h2 style="text-align: center; color: var(--main-purple); margin-bottom: 30px;">معرض المنتجات الحديثة</h2>
+    <div class="grid-layout">
+        <!-- 14 منتج -->
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1517336712412-ad89a3a6f9d9?w=300" alt="لابتوب"><h3>MacBook Pro M3</h3><span class="price-tag">1200 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=300" alt="ايفون"><h3>iPhone 15 Pro Max</h3><span class="price-tag">850 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=300" alt="ايباد"><h3>iPad Air 5</h3><span class="price-tag">520 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="ساعة"><h3>Apple Watch Ultra</h3><span class="price-tag">650 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=300" alt="بلايستيشن"><h3>PS5 Slim Console</h3><span class="price-tag">410 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?w=300" alt="سامسونج"><h3>Samsung S24 Ultra</h3><span class="price-tag">880 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="سماعات"><h3>Beats Studio Headphones</h3><span class="price-tag">210 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=300" alt="كاميرا"><h3>Canon EOS R5</h3><span class="price-tag">1450 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=300" alt="كيبورد"><h3>Gaming Keyboard RGB</h3><span class="price-tag">65 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=300" alt="شاشة"><h3>4K Gaming Monitor</h3><span class="price-tag">340 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=300" alt="سماعة"><h3>JBL Portable Speaker</h3><span class="price-tag">120 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1525547718511-ad749e739379?w=300" alt="لابتوب"><h3>MSI Gaming Laptop</h3><span class="price-tag">1150 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1610465299996-30f240ac2b1c?w=300" alt="بي سي"><h3>Custom Gaming PC</h3><span class="price-tag">1600 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=300" alt="تلفاز"><h3>Smart TV 65 Inch</h3><span class="price-tag">590 JOD</span><button class="btn-buy">إضافة للسلة</button></div>
+    </div>
+</section>
+
+<footer class="contact-footer">
+    <div class="footer-content">
+        <div class="footer-logo">
+            <div class="logo-symbol">W</div>
+            <p>WEBINET للأجهزة الإلكترونية</p>
+        </div>
+        <div class="contact-info">
+            <h3>اتصل بنا</h3>
+            <p><i class="fas fa-phone-alt"></i> 00962 79 000 0000</p>
+            <p><i class="fas fa-envelope"></i> info@webinet-jo.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> عمان - الأردن</p>
+        </div>
+        <div class="social-links">
+            <h3>تابعنا</h3>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+    <p style="text-align: center; margin-top: 30px; border-top: 1px solid #333; padding-top: 20px;">&copy; 2026 جميع الحقوق محفوظة لشركة WEBINET</p>
+</footer>
+
+</body>
+</html>
